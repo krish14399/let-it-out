@@ -1350,14 +1350,6 @@ export default function App() {
         )}
       </main>
 
-      <DevPanel
-        show={showDev}
-        setShow={setShowDev}
-        derived={derived}
-        seedStars={seedStars}
-        clearAll={clearAll}
-      />
-
       {overlay && <TransformOverlay overlay={overlay} />}
 
       {migratePrompt && (
